@@ -1,0 +1,12 @@
+[Unit]
+Description=caixa-preta: manda o estado da máquina pra fora dela (temperatura, carga, memória, energia)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+ExecStart=/usr/local/sbin/caixa-preta.sh
+# Leve de propósito: a medição não pode virar a carga que ela mede.
+Nice=10
+IOSchedulingClass=idle
+TimeoutStartSec=40
