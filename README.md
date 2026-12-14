@@ -22,7 +22,7 @@ Feito pra resolver um problema real (ver [Caso real](#caso-real)): um servidor d
   13:50:40 cpu=90 fan=4325 load=1.2 psi=0 mem=6700 swap=3000 top=node:6
    palpite: CALOR (cpu 90 °C com load 1.2)
 ```
-<sub>Saída do `leitor/ultimas.sh` sobre `exemplos/caixa.log` (colunas resumidas).</sub>
+<sub>Saída do `leitor/ultimas.sh` sobre `exemplos/caixa.log`, um log ilustrativo montado com os números do caso real (colunas resumidas).</sub>
 
 ## O problema
 
@@ -132,7 +132,7 @@ Ganho de cerca de 20 °C, e o servidor parou de cair.
 coletor/   caixa-preta.sh · caixa-preta.service · caixa-preta.timer · instalar.sh
 receptor/  index.php (recebe) · vigia.php (alerta)
 leitor/    ultimas.sh (o que aconteceu antes de cada queda)
-exemplos/  caixa.log (uma queda por sobrecarga e uma por calor)
+exemplos/  caixa.log (ilustrativo: reproduz as duas quedas do caso real, uma por sobrecarga e uma por calor)
 ```
 
 ## Licença
